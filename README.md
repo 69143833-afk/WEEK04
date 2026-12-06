@@ -9,12 +9,15 @@
 
 ภาพสวนสาธารณะ อบจ.เชียงใหม่ : https://github.com/user-attachments/assets/32cce6ef-4264-433e-bad8-5736df93f154
 
-# ไฟล์เว็บ
+## ไฟล์เว็บไซต์
 
 [Week4_69143833.html](https://github.com)
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week4_69143833</title>
 </head>
 <body>
 
